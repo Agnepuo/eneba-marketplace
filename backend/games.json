@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Grand Theft Auto VI",
+    "platform": "PlayStation",
+    "region": "Global",
+    "description": "Return to the neon-soaked streets of Vice City in Rockstar's most ambitious open-world crime epic. Play through a sprawling story packed with high-stakes heists, dynamic characters, and unmatched freedom.",
+    "genre": "Action-Adventure",
+    "year": 2026
+  },
+  {
+    "name": "Grand Theft Auto VI",
+    "platform": "Xbox",
+    "region": "Europe",
+    "description": "Return to the neon-soaked streets of Vice City in Rockstar's most ambitious open-world crime epic. Play through a sprawling story packed with high-stakes heists, dynamic characters, and unmatched freedom.",
+    "genre": "Action-Adventure",
+    "year": 2026
+  },
+  {
+    "name": "Resident Evil: Requiem",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Survive a terrifying new chapter in Capcom's iconic survival horror franchise. Manage scarce resources and unravel a sinister bioweapon conspiracy across atmospheric, dread-filled environments.",
+    "genre": "Survival Horror",
+    "year": 2026
+  },
+  {
+    "name": "Resident Evil: Requiem",
+    "platform": "PlayStation",
+    "region": "Europe",
+    "description": "Survive a terrifying new chapter in Capcom's iconic survival horror franchise. Manage scarce resources and unravel a sinister bioweapon conspiracy across atmospheric, dread-filled environments.",
+    "genre": "Survival Horror",
+    "year": 2026
+  },
+  {
+    "name": "007 First Light",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Step into the shoes of a young James Bond on his earliest missions in this stealth-driven spy thriller from IO Interactive. Use gadgets, disguises, and sharp instincts to outwit global threats.",
+    "genre": "Action-Adventure",
+    "year": 2026
+  },
+  {
+    "name": "007 First Light",
+    "platform": "Xbox",
+    "region": "Global",
+    "description": "Step into the shoes of a young James Bond on his earliest missions in this stealth-driven spy thriller from IO Interactive. Use gadgets, disguises, and sharp instincts to outwit global threats.",
+    "genre": "Action-Adventure",
+    "year": 2026
+  },
+  {
+    "name": "Call of Duty: Modern Warfare 4",
+    "platform": "PC",
+    "region": "Europe",
+    "description": "Experience high-octane tactical combat across a gripping global campaign and fast-paced multiplayer arenas. Customize your loadout and dominate in competitive objective-based modes.",
+    "genre": "First-Person Shooter",
+    "year": 2026
+  },
+  {
+    "name": "Call of Duty: Modern Warfare 4",
+    "platform": "PlayStation",
+    "region": "Global",
+    "description": "Experience high-octane tactical combat across a gripping global campaign and fast-paced multiplayer arenas. Customize your loadout and dominate in competitive objective-based modes.",
+    "genre": "First-Person Shooter",
+    "year": 2026
+  },
+  {
+    "name": "EA Sports FC 27",
+    "platform": "PlayStation",
+    "region": "Europe",
+    "description": "Build your dream squad and compete across the world's biggest football leagues with refined physics and realistic player movement. Play solo in Career Mode or challenge rivals online in Ultimate Team.",
+    "genre": "Sports",
+    "year": 2026
+  },
+  {
+    "name": "EA Sports FC 27",
+    "platform": "Xbox",
+    "region": "Global",
+    "description": "Build your dream squad and compete across the world's biggest football leagues with refined physics and realistic player movement. Play solo in Career Mode or challenge rivals online in Ultimate Team.",
+    "genre": "Sports",
+    "year": 2026
+  },
+  {
+    "name": "EA Sports FC 27",
+    "platform": "Nintendo",
+    "region": "Europe",
+    "description": "Take the pitch anywhere with authentic football action featuring hundreds of licensed clubs and tournaments. Enjoy updated rosters and local multiplayer matches on the go.",
+    "genre": "Sports",
+    "year": 2026
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Become a cyber-enhanced mercenary fighting for survival in the sprawling metropolis of Night City. Shape your story through branching choices, high-tech weaponry, and deep character customization.",
+    "genre": "Action RPG",
+    "year": 2020
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "platform": "PlayStation",
+    "region": "Europe",
+    "description": "Become a cyber-enhanced mercenary fighting for survival in the sprawling metropolis of Night City. Shape your story through branching choices, high-tech weaponry, and deep character customization.",
+    "genre": "Action RPG",
+    "year": 2020
+  },
+  {
+    "name": "Elden Ring",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Explore the vast, perilous Lands Between in this critically acclaimed dark fantasy action RPG. Conquer colossal bosses and uncover ancient secrets through challenging, rewarding combat.",
+    "genre": "Action RPG",
+    "year": 2022
+  },
+  {
+    "name": "Elden Ring",
+    "platform": "Xbox",
+    "region": "Europe",
+    "description": "Explore the vast, perilous Lands Between in this critically acclaimed dark fantasy action RPG. Conquer colossal bosses and uncover ancient secrets through challenging, rewarding combat.",
+    "genre": "Action RPG",
+    "year": 2022
+  },
+  {
+    "name": "Red Dead Redemption 2",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Follow outlaw Arthur Morgan and the Van der Linde gang across a breathtaking, fading American frontier. Live through an unforgettable narrative filled with bank robberies, hunting, and survival.",
+    "genre": "Action-Adventure",
+    "year": 2019
+  },
+  {
+    "name": "Red Dead Redemption 2",
+    "platform": "PlayStation",
+    "region": "Europe",
+    "description": "Follow outlaw Arthur Morgan and the Van der Linde gang across a breathtaking, fading American frontier. Live through an unforgettable narrative filled with bank robberies, hunting, and survival.",
+    "genre": "Action-Adventure",
+    "year": 2018
+  },
+  {
+    "name": "Baldur's Gate 3",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Gather your party and embark on an epic Dungeons & Dragons adventure filled with rich storytelling and tactical turn-based combat. Every decision shapes the fate of the Forgotten Realms.",
+    "genre": "RPG",
+    "year": 2023
+  },
+  {
+    "name": "Baldur's Gate 3",
+    "platform": "PlayStation",
+    "region": "Global",
+    "description": "Gather your party and embark on an epic Dungeons & Dragons adventure filled with rich storytelling and tactical turn-based combat. Every decision shapes the fate of the Forgotten Realms.",
+    "genre": "RPG",
+    "year": 2023
+  },
+  {
+    "name": "Grand Theft Auto V",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Pull off daring heists across Los Santos and Blaine County as three distinct criminals. Dive into GTA Online for endless co-op missions, races, and custom player-made modes.",
+    "genre": "Action-Adventure",
+    "year": 2015
+  },
+  {
+    "name": "Minecraft",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Mine resources, craft tools, and build anything you can imagine in an infinite blocky world. Survive against nocturnal monsters or unleash your creativity with friends in Creative Mode.",
+    "genre": "Sandbox",
+    "year": 2011
+  },
+  {
+    "name": "Minecraft",
+    "platform": "Nintendo",
+    "region": "Europe",
+    "description": "Mine resources, craft tools, and build anything you can imagine in an infinite blocky world. Survive against nocturnal monsters or unleash your creativity with friends on the go.",
+    "genre": "Sandbox",
+    "year": 2017
+  },
+  {
+    "name": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo",
+    "region": "Global",
+    "description": "Rediscover Link's timeless quest across Hyrule in a stunningly rebuilt edition for Nintendo Switch 2. Travel through time, solve intricate dungeons, and defeat Ganondorf.",
+    "genre": "Action-Adventure",
+    "year": 2026
+  },
+  {
+    "name": "Donkey Kong Bananza",
+    "platform": "Nintendo",
+    "region": "Europe",
+    "description": "Smash, swing, and explore vibrant 3D worlds as Donkey Kong on a chaotic quest to recover stolen golden bananas. Packed with destructible environments and playful platforming challenges.",
+    "genre": "Platformer",
+    "year": 2025
+  },
+  {
+    "name": "Hogwarts Legacy",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Live out your wizarding fantasy in the 1800s as a student at Hogwarts School of Witchcraft and Wizardry. Cast spells, brew potions, tame magical beasts, and uncover an ancient secret.",
+    "genre": "Action RPG",
+    "year": 2023
+  },
+  {
+    "name": "Monster Hunter Wilds",
+    "platform": "PC",
+    "region": "Europe",
+    "description": "Track and hunt colossal monsters across shifting, living ecosystems solo or in four-player co-op. Craft powerful armor and weapons from your fallen prey to take on deadlier threats.",
+    "genre": "Action RPG",
+    "year": 2025
+  },
+  {
+    "name": "Forza Horizon 6",
+    "platform": "Xbox",
+    "region": "Global",
+    "description": "Race hundreds of meticulously detailed cars across a sprawling open-world festival filled with dynamic weather and seasons. Compete in street races, off-road stunts, and online Horizon events.",
+    "genre": "Racing",
+    "year": 2026
+  },
+  {
+    "name": "Marvel's Wolverine",
+    "platform": "PlayStation",
+    "region": "Global",
+    "description": "Unleash adamantium claws in a visceral third-person action-adventure crafted by Insomniac Games. Follow Logan's gritty, character-driven journey across brutal combat encounters.",
+    "genre": "Action-Adventure",
+    "year": 2026
+  },
+  {
+    "name": "The Witcher 3: Wild Hunt",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Play as monster hunter Geralt of Rivia in a sprawling fantasy world torn by war and dark magic. Track down your missing adopted daughter while making morally complex choices.",
+    "genre": "Action RPG",
+    "year": 2015
+  },
+  {
+    "name": "Stardew Valley",
+    "platform": "Nintendo",
+    "region": "Global",
+    "description": "Leave city life behind to restore your grandfather's overgrown farm into a thriving homestead. Grow crops, raise animals, befriend quirky townsfolk, and explore mysterious caves.",
+    "genre": "Simulation",
+    "year": 2017
+  },
+  {
+    "name": "Hollow Knight",
+    "platform": "Nintendo",
+    "region": "Europe",
+    "description": "Descend into the sprawling, hand-drawn underground kingdom of Hallownest in this critically acclaimed action-adventure. Battle fierce insects, unlock powerful new abilities, and uncover ancient secrets as you carve your own path through a hauntingly beautiful world.",
+    "genre": "Metroidvania",
+    "year": 2018
+  },
+  {
+    "name": "Elden Ring",
+    "platform": "PlayStation",
+    "region": "Europe",
+    "description": "Explore the vast, perilous Lands Between in this critically acclaimed dark fantasy action RPG. Conquer colossal bosses and uncover ancient secrets through challenging, rewarding combat.",
+    "genre": "Action RPG",
+    "year": 2022
+  },
+  {
+    "name": "Stardew Valley",
+    "platform": "PC",
+    "region": "Global",
+    "description": "Leave city life behind to restore your grandfather's overgrown farm into a thriving homestead. Grow crops, raise animals, befriend quirky townsfolk, and explore mysterious caves.",
+    "genre": "Simulation",
+    "year": 2017
+  }
+]
